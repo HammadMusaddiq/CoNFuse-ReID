@@ -3,7 +3,7 @@
 > **The paper is under review. Code and models will be published after acceptance.**
 
 <p align="center">
-  <img src="assets/motivation.png" width="95%" alt="CoNFuse motivation">
+  <img src="motivation.png" width="95%" alt="CoNFuse motivation">
 </p>
 
 ## Overview
